@@ -13,6 +13,7 @@ on:
   # seem to vaguely remember something like this)
   schedule:
     - cron: "12 * * * *"
+  workflow_dispatch:
 
 # Cancel in-progress workflows when pushing
 # a new commit on the same branch
